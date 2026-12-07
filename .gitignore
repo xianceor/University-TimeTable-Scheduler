@@ -1,0 +1,54 @@
+# Node dependencies
+node_modules/
+
+# Next.js generated files
+.next/
+out/
+dist/
+build/
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Institutional source data (review before public release)
+/data/
+/timetable_2.csv
+
+# Backend generated files and local databases
+backend/.pytest_cache/
+backend/timetable.db
+backend/timetable.db-*
+backend/timetable_2.csv
+
+# Local institutional data
+backend/sample_data/
+
+# Demo datasets pending public-release verification
+/enrollment_room_conflict_demo.csv
+/room_conflict_schedule_demo.csv

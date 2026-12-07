@@ -1,0 +1,394 @@
+Section	Day	Period	Time	CourseCode	CourseName	Group	ElectiveTag	Room	Building	TeacherCode	TeacherName	CapstonePanel
+B.TECH CSE VII - A (Computer Science)	Monday	1	9:00-9:50	CSP473	Machine Learning Lab	1		315	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - A (Computer Science)	Monday	2	9:55-10:45	MENTORING	MENTORING	2		505A	B3	11167	Dr. Amit Sharma	
+B.TECH CSE VII - A (Computer Science)	Monday	3	10:50-11:40	CSE473	Machine Learning			313A	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - A (Computer Science)	Monday	4	11:45-12:35	CSE062	Mobile Computing			313A	B1	12719	Dr. Shubham Kumar	
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			108	B1	11295	Prof. (Dr.) Jayant Shekhar	2
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			108	B1	10882	Prof. (Dr.) Shajee Mohan B. S.	3
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			117	B1	9620	Prof. (Dr.) Vasudha Arora	4
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			108	B1	8569	Prof. (Dr.) Ambuj Agarwal	5
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			117	B1	6096	Prof. (Dr.) Anil Kumar Sagar	6
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			117	B1	758	Prof. (Dr.) Sudeep Varshney	7
+B.TECH CSE VII - A (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			108	B1	11554	Prof. (Dr.) Velayudham Sathiyasuntharam	8
+B.TECH CSE VII - A (Computer Science)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		010A	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - A (Computer Science)	Thursday	3	10:50-11:40	CSE473	Machine Learning			313A	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - A (Computer Science)	Thursday	4	11:45-12:35	CSE062	Mobile Computing			313A	B1	12719	Dr. Shubham Kumar	
+B.TECH CSE VII - A (Computer Science)	Thursday	5	12:35-13:25	NV62010	Quantum Computing with AI			312A	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - A (Computer Science)	Thursday	7	14:20-15:10	MENTORING	MENTORING			505A	B3	6097	Dr. Gaurav Raj	
+B.TECH CSE VII - A (Computer Science)	Friday	1	9:00-9:50	CSE473	Machine Learning			104	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - A (Computer Science)	Friday	2	9:55-10:45	NV62010	Quantum Computing with AI			108	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - A (Computer Science)	Friday	5	12:35-13:25	CSE062	Mobile Computing			104	B1	12719	Dr. Shubham Kumar	
+B.TECH CSE VII - B (Computer Science)	Monday	1	9:00-9:50	CSP473	Machine Learning Lab	1		010B	B1	8702	Dr. Saptadeepa Kalita	
+B.TECH CSE VII - B (Computer Science)	Monday	2	9:55-10:45	MENTORING	MENTORING	2		505B	B3	11845	Dr. Jyoti Gautam	
+B.TECH CSE VII - B (Computer Science)	Monday	4	11:45-12:35	CSE062	Mobile Computing			312A	B1	6342	Dr. Bharat Bhushan	
+B.TECH CSE VII - B (Computer Science)	Monday	5	12:35-13:25	CSE473	Machine Learning			504	B3	8702	Dr. Saptadeepa Kalita	
+B.TECH CSE VII - B (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			206	B3	11760	Prof. (Dr.) Sandeep Gupta	1
+B.TECH CSE VII - B (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			206	B3	759	Prof. (Dr.) Amrita	2
+B.TECH CSE VII - B (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			117	B1	12611	Prof. (Dr.) Krishnan Batri	4
+B.TECH CSE VII - B (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			117	B1	511	Prof. (Dr.) Gouri Shankar Mishra	6
+B.TECH CSE VII - B (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1					4813	Prof. (Dr.) Ali Imam Abidi	7
+B.TECH CSE VII - B (Computer Science)	Monday	8	15:15-16:05	CSP497	Capstone - 1			206	B3	11760	Prof. (Dr.) Sandeep Gupta	1
+B.TECH CSE VII - B (Computer Science)	Monday	8	15:15-16:05	CSP497	Capstone - 1			206	B3	759	Prof. (Dr.) Amrita	2
+B.TECH CSE VII - B (Computer Science)	Monday	8	15:15-16:05	CSP497	Capstone - 1			206	B3	4813	Prof. (Dr.) Ali Imam Abidi	7
+B.TECH CSE VII - B (Computer Science)	Monday	8	15:15-16:05	CSP497	Capstone - 1			206	B3	14343	Prof. (Dr.) K. Meena	8
+B.TECH CSE VII - B (Computer Science)	Wednesday	1	9:00-9:50	CSP473	Machine Learning Lab	2		010A	B1	8702	Dr. Saptadeepa Kalita	
+B.TECH CSE VII - B (Computer Science)	Wednesday	2	9:55-10:45	MENTORING	MENTORING			505A	B3	511	Prof. (Dr.) Gouri Shankar Mishra	
+B.TECH CSE VII - B (Computer Science)	Wednesday	3	10:50-11:40	NV62010	Quantum Computing with AI			313B	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - B (Computer Science)	Wednesday	4	11:45-12:35	CSE062	Mobile Computing			117	B1	6342	Dr. Bharat Bhushan	
+B.TECH CSE VII - B (Computer Science)	Wednesday	5	12:35-13:25	CSE473	Machine Learning			109	B1	8702	Dr. Saptadeepa Kalita	
+B.TECH CSE VII - B (Computer Science)	Wednesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	7500	Prof. (Dr.) Rajendra Kumar	5
+B.TECH CSE VII - B (Computer Science)	Thursday	3	10:50-11:40	NV62010	Quantum Computing with AI			204	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - B (Computer Science)	Thursday	4	11:45-12:35	CSE062	Mobile Computing			105	B1	6342	Dr. Bharat Bhushan	
+B.TECH CSE VII - B (Computer Science)	Thursday	5	12:35-13:25	CSE473	Machine Learning			105	B1	8702	Dr. Saptadeepa Kalita	
+B.TECH CSE VII - C (Computer Science)	Monday	1	9:00-9:50	CSP473	Machine Learning Lab	2		214C	B1	13264	Ms. Shifa Shah	
+B.TECH CSE VII - C (Computer Science)	Monday	3	10:50-11:40	CSE062	Mobile Computing			312A	B1	10977	Mr. Jitendra Singh	
+B.TECH CSE VII - C (Computer Science)	Monday	4	11:45-12:35	CSE473	Machine Learning			217	B1	13264	Ms. Shifa Shah	
+B.TECH CSE VII - C (Computer Science)	Monday	5	12:35-13:25	NV62010	Quantum Computing with AI			217	B1	12246	Mr. Ketan Anand	
+B.TECH CSE VII - C (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			206	B3	8567	Dr. Sandeep Kumar	3
+B.TECH CSE VII - C (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			108	B1	5553	Dr. Mayank Kumar Goyal	6
+B.TECH CSE VII - C (Computer Science)	Tuesday	2	9:55-10:45	CSE062	Mobile Computing			207	B1	10977	Mr. Jitendra Singh	
+B.TECH CSE VII - C (Computer Science)	Tuesday	3	10:50-11:40	NV62010	Quantum Computing with AI			207	B1	12246	Mr. Ketan Anand	
+B.TECH CSE VII - C (Computer Science)	Tuesday	5	12:35-13:25	CSE473	Machine Learning			206	B1	13264	Ms. Shifa Shah	
+B.TECH CSE VII - C (Computer Science)	Wednesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	6097	Dr. Gaurav Raj	1
+B.TECH CSE VII - C (Computer Science)	Wednesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	7812	Dr. Shree Harsh Attri	2
+B.TECH CSE VII - C (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	9000	Dr. Amrit Kumar Agrawal	7
+B.TECH CSE VII - C (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	9987	Dr. Yojna Arora	8
+B.TECH CSE VII - C (Computer Science)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	1		214C	B1	13264	Ms. Shifa Shah	
+B.TECH CSE VII - C (Computer Science)	Thursday	2	9:55-10:45	MENTORING	MENTORING	2		108	B1	8708	Ms. Jyoti Pruthi	
+B.TECH CSE VII - C (Computer Science)	Thursday	3	10:50-11:40	CSE473	Machine Learning			118	B1	13264	Ms. Shifa Shah	
+B.TECH CSE VII - C (Computer Science)	Thursday	4	11:45-12:35	CSE062	Mobile Computing			106	B1	10977	Mr. Jitendra Singh	
+B.TECH CSE VII - C (Computer Science)	Thursday	5	12:35-13:25	MENTORING	MENTORING			505B	B3	9987	Dr. Yojna Arora	
+B.TECH CSE VII - D (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			108	B1	9602	Dr. Krishan Kumar	2
+B.TECH CSE VII - D (Computer Science)	Tuesday	1	9:00-9:50	MENTORING	MENTORING			118	B1	11761	Dr. Harminder Kaur	
+B.TECH CSE VII - D (Computer Science)	Tuesday	2	9:55-10:45	CSE062	Mobile Computing			206	B1	15289	Dr. Suresh Kumar	
+B.TECH CSE VII - D (Computer Science)	Tuesday	3	10:50-11:40	CSP473	Machine Learning Lab	1		010A	B1	12258	Dr. Gopal Chandra Jana	
+B.TECH CSE VII - D (Computer Science)	Tuesday	3	10:50-11:40	MENTORING	MENTORING	2		107	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - D (Computer Science)	Tuesday	5	12:35-13:25	CSE473	Machine Learning			205	B1	12258	Dr. Gopal Chandra Jana	
+B.TECH CSE VII - D (Computer Science)	Wednesday	1	9:00-9:50	CSP473	Machine Learning Lab	2		214C	B1	12258	Dr. Gopal Chandra Jana	
+B.TECH CSE VII - D (Computer Science)	Wednesday	3	10:50-11:40	CSE473	Machine Learning			313A	B1	12258	Dr. Gopal Chandra Jana	
+B.TECH CSE VII - D (Computer Science)	Wednesday	4	11:45-12:35	CSE062	Mobile Computing			104	B1	15289	Dr. Suresh Kumar	
+B.TECH CSE VII - D (Computer Science)	Wednesday	5	12:35-13:25	NV62010	Quantum Computing with AI			106	B1	12246	Mr. Ketan Anand	
+B.TECH CSE VII - D (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			504	B3	542	Dr. Pushpendra Kumar Rajput	3
+B.TECH CSE VII - D (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			504	B3	4074	Dr. Rani Astya	5
+B.TECH CSE VII - D (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	5666	Dr. Abhishek Singh Verma	6
+B.TECH CSE VII - D (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	6342	Dr. Bharat Bhushan	7
+B.TECH CSE VII - D (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	9598	Dr. Shelja Sharma	1
+B.TECH CSE VII - D (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	9750	Dr. Nidhi Gupta	4
+B.TECH CSE VII - D (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	10881	Dr. Zatin Gupta	8
+B.TECH CSE VII - D (Computer Science)	Thursday	3	10:50-11:40	CSE473	Machine Learning			106	B1	12258	Dr. Gopal Chandra Jana	
+B.TECH CSE VII - D (Computer Science)	Thursday	4	11:45-12:35	CSE062	Mobile Computing			104	B1	15289	Dr. Suresh Kumar	
+B.TECH CSE VII - D (Computer Science)	Thursday	5	12:35-13:25	NV62010	Quantum Computing with AI			104	B1	12246	Mr. Ketan Anand	
+B.TECH CSE VII - E (Computer Science)	Monday	1	9:00-9:50	NV62010	Quantum Computing with AI			107	B1	11140	Mr. Ashish Jain	
+B.TECH CSE VII - E (Computer Science)	Monday	2	9:55-10:45	NV62010	Quantum Computing with AI			108	B1	11140	Mr. Ashish Jain	
+B.TECH CSE VII - E (Computer Science)	Monday	4	11:45-12:35	CSE062	Mobile Computing			205	B1	10930	Dr. Dharmendra Kumar	
+B.TECH CSE VII - E (Computer Science)	Monday	5	12:35-13:25	CSE473	Machine Learning			204	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - E (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1					9586	Dr. Shikha Verma	5
+B.TECH CSE VII - E (Computer Science)	Tuesday	6	13:25-14:15	CSP497	Capstone - 1			504	B3	9743	Mr. Nikhil Ranjan	1
+B.TECH CSE VII - E (Computer Science)	Wednesday	1	9:00-9:50	CSP473	Machine Learning Lab	1		214B	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - E (Computer Science)	Wednesday	3	10:50-11:40	CSE473	Machine Learning			312A	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - E (Computer Science)	Wednesday	4	11:45-12:35	CSE062	Mobile Computing			217	B1	10930	Dr. Dharmendra Kumar	
+B.TECH CSE VII - E (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			105	B1	11043	Dr. Seema Shukla	2
+B.TECH CSE VII - E (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			105	B1	11106	Dr. Inderpreet Kaur	3
+B.TECH CSE VII - E (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	11168	Dr. Laxmi Kant Sagar	4
+B.TECH CSE VII - E (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	11845	Dr. Jyoti Gautam	6
+B.TECH CSE VII - E (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1					11899	Ms. Shruti Mehra	7
+B.TECH CSE VII - E (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			705A	B2	11902	Dr. Keshav Kaushik	8
+B.TECH CSE VII - E (Computer Science)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		214B	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - E (Computer Science)	Thursday	3	10:50-11:40	CSE062	Mobile Computing			205	B1	10930	Dr. Dharmendra Kumar	
+B.TECH CSE VII - E (Computer Science)	Thursday	4	11:45-12:35	CSE473	Machine Learning			204	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - E (Computer Science)	Thursday	5	12:35-13:25	MENTORING	MENTORING			502	B3	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - E (Computer Science)	Thursday	5	12:35-13:25	MENTORING	MENTORING	2		505A	B3	5989	Dr. Sushant Jhingran	
+B.TECH CSE VII - F (Computer Science)	Monday	1	9:00-9:50	CSP473	Machine Learning Lab	1		211C	B1		Ms. Shaifali Sharma	
+B.TECH CSE VII - F (Computer Science)	Monday	3	10:50-11:40	CSE062	Mobile Computing			206	B1	11108	Mr. Ashish Kumar	
+B.TECH CSE VII - F (Computer Science)	Monday	4	11:45-12:35	CSE473	Machine Learning			206	B1		Ms. Shaifali Sharma	
+B.TECH CSE VII - F (Computer Science)	Monday	6	13:25-14:15	NV62010	Quantum Computing with AI			104	B1	14125	Mr. Kanamala Suresh	
+B.TECH CSE VII - F (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			107	B4	12613	Dr. S. Lakshmi	1
+B.TECH CSE VII - F (Computer Science)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			312A	B1	12720	Dr. Y. Sucharitha	4
+B.TECH CSE VII - F (Computer Science)	Wednesday	2	9:55-10:45	MENTORING	MENTORING			109	B1	11229	Mr. Shashi Kant	
+B.TECH CSE VII - F (Computer Science)	Wednesday	2	9:55-10:45	MENTORING	MENTORING	2		104	B1	11040	Dr. Annu Mishra	
+B.TECH CSE VII - F (Computer Science)	Wednesday	3	10:50-11:40	CSE062	Mobile Computing			217	B1	11108	Mr. Ashish Kumar	
+B.TECH CSE VII - F (Computer Science)	Wednesday	4	11:45-12:35	CSE473	Machine Learning			206	B1		Ms. Shaifali Sharma	
+B.TECH CSE VII - F (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			105	B1	12626	Dr. Rohit Kumar Sachan	2
+B.TECH CSE VII - F (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			118	B1	12719	Dr. Shubham Kumar	3
+B.TECH CSE VII - F (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			118	B1	8856	Dr. Ankit Khare	5
+B.TECH CSE VII - F (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			105	B1	13251	Dr. Amit Seth	6
+B.TECH CSE VII - F (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			105	B1	7565	Dr. Vivek Kumar Singh	8
+B.TECH CSE VII - F (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1			313B	B1	13884	Dr. Neetu Faujdar	7
+B.TECH CSE VII - F (Computer Science)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		214A	B1		Ms. Shaifali Sharma	
+B.TECH CSE VII - F (Computer Science)	Thursday	3	10:50-11:40	CSE062	Mobile Computing			206	B1	11108	Mr. Ashish Kumar	
+B.TECH CSE VII - F (Computer Science)	Thursday	4	11:45-12:35	CSE473	Machine Learning			206	B1		Ms. Shaifali Sharma	
+B.TECH CSE VII - F (Computer Science)	Thursday	9	16:05-16:55	NV62010	Quantum Computing with AI			109	B1	14125	Mr. Kanamala Suresh	
+B.TECH CSE VII - G (Computer Science)	Monday	1	9:00-9:50	CSP473	Machine Learning Lab	1		010A	B1	511	Prof. (Dr.) Gouri Shankar Mishra	
+B.TECH CSE VII - G (Computer Science)	Monday	2	9:55-10:45	MENTORING	MENTORING	2		105	B1	11168	Dr. Laxmi Kant Sagar	
+B.TECH CSE VII - G (Computer Science)	Monday	3	10:50-11:40	CSE062	Mobile Computing			207	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - G (Computer Science)	Monday	4	11:45-12:35	CSE473	Machine Learning			207	B1	511	Prof. (Dr.) Gouri Shankar Mishra	
+B.TECH CSE VII - G (Computer Science)	Monday	5	12:35-13:25	NV62010	Quantum Computing with AI			207	B1	14125	Mr. Kanamala Suresh	
+B.TECH CSE VII - G (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1					5099	Dr. Kanika Singla	6
+B.TECH CSE VII - G (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1			312A	B1	9768	Dr. Swati Singal	2
+B.TECH CSE VII - G (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1					10956	Dr. Manmohan Singh Yadav	4
+B.TECH CSE VII - G (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1							1
+B.TECH CSE VII - G (Computer Science)	Wednesday	3	10:50-11:40	CSE062	Mobile Computing			207	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - G (Computer Science)	Wednesday	4	11:45-12:35	CSE473	Machine Learning			207	B1	511	Prof. (Dr.) Gouri Shankar Mishra	
+B.TECH CSE VII - G (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			118	B1	9554	Dr. Smita Tiwari	1
+B.TECH CSE VII - G (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			204	B1	9913	Dr. Kali Charan	3
+B.TECH CSE VII - G (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			118	B1	11167	Dr. Amit Sharma	5
+B.TECH CSE VII - G (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			118	B1	10930	Dr. Dharmendra Kumar	7
+B.TECH CSE VII - G (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1					15368	Dr. Shikha	8
+B.TECH CSE VII - G (Computer Science)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		211A	B1	511	Prof. (Dr.) Gouri Shankar Mishra	
+B.TECH CSE VII - G (Computer Science)	Thursday	2	9:55-10:45	MENTORING	MENTORING			117	B1	7500	Prof. (Dr.) Rajendra Kumar	
+B.TECH CSE VII - G (Computer Science)	Thursday	3	10:50-11:40	CSE062	Mobile Computing			117	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - G (Computer Science)	Thursday	4	11:45-12:35	CSE473	Machine Learning			117	B1	511	Prof. (Dr.) Gouri Shankar Mishra	
+B.TECH CSE VII - G (Computer Science)	Thursday	6	13:25-14:15	NV62010	Quantum Computing with AI			117	B1	14125	Mr. Kanamala Suresh	
+B.TECH CSE VII - H (Computer Science)	Monday	1	9:00-9:50	CSP473	Machine Learning Lab	1		119B	B1	14343	Prof. (Dr.) K. Meena	
+B.TECH CSE VII - H (Computer Science)	Monday	3	10:50-11:40	CSE062	Mobile Computing		Mobile Computing	118	B1	9005	Dr. Bal Krishna Saraswat	
+B.TECH CSE VII - H (Computer Science)	Monday	3	10:50-11:40	CSE063	Quantum Computing		Quantum Computing	107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - H (Computer Science)	Monday	4	11:45-12:35	CSE473	Machine Learning			118	B1	14343	Prof. (Dr.) K. Meena	
+B.TECH CSE VII - H (Computer Science)	Monday	7	14:20-15:10	CSP497	Capstone - 1					8702	Dr. Saptadeepa Kalita	2
+B.TECH CSE VII - H (Computer Science)	Tuesday	1	9:00-9:50	NV62010	Quantum Computing with AI			117	B1	14125	Mr. Kanamala Suresh	
+B.TECH CSE VII - H (Computer Science)	Tuesday	2	9:55-10:45	CSE062	Mobile Computing		Mobile Computing	118	B1	9005	Dr. Bal Krishna Saraswat	
+B.TECH CSE VII - H (Computer Science)	Tuesday	2	9:55-10:45	CSE063	Quantum Computing		Quantum Computing	107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - H (Computer Science)	Tuesday	3	10:50-11:40	CSP473	Machine Learning Lab	2		119B	B1	14343	Prof. (Dr.) K. Meena	
+B.TECH CSE VII - H (Computer Science)	Tuesday	5	12:35-13:25	CSE473	Machine Learning			118	B1	14343	Prof. (Dr.) K. Meena	
+B.TECH CSE VII - H (Computer Science)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			312A	B1	9599	Dr. Rosey Chauhan	1
+B.TECH CSE VII - H (Computer Science)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			312A	B1	10965	Dr. Amit Bhola	5
+B.TECH CSE VII - H (Computer Science)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			312A	B1	11040	Dr. Annu Mishra	7
+B.TECH CSE VII - H (Computer Science)	Wednesday	1	9:00-9:50	NV62010	Quantum Computing with AI			118	B1	14125	Mr. Kanamala Suresh	
+B.TECH CSE VII - H (Computer Science)	Wednesday	2	9:55-10:45	MENTORING	MENTORING			118	B1	11099	Ms. Kamini	
+B.TECH CSE VII - H (Computer Science)	Wednesday	2	9:55-10:45	MENTORING	MENTORING	2		105	B1	10003	Mr. Durgesh Kumar	
+B.TECH CSE VII - H (Computer Science)	Wednesday	3	10:50-11:40	CSE062	Mobile Computing		Mobile Computing	118	B1	9005	Dr. Bal Krishna Saraswat	
+B.TECH CSE VII - H (Computer Science)	Wednesday	3	10:50-11:40	CSE063	Quantum Computing		Quantum Computing	107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - H (Computer Science)	Wednesday	4	11:45-12:35	CSE473	Machine Learning			118	B1	14343	Prof. (Dr.) K. Meena	
+B.TECH CSE VII - H (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			204	B1	12258	Dr. Gopal Chandra Jana	4
+B.TECH CSE VII - H (Computer Science)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			204	B1	6341	Dr. Avinash Kumar	6
+B.TECH CSE VII - H (Computer Science)	Wednesday	8	15:15-16:05	CSP497	Capstone - 1					5989	Dr. Sushant Jhingran	3
+B.TECH CSE VII - I Fast Track (ALL)	Thursday	5	12:35-13:25	MENTORING	MENTORING			205	B1	9893	Dr. Shivam Tiwari	
+B.TECH CSE VII - I Fast Track (ALL)	Thursday	5	12:35-13:25	MENTORING	MENTORING	2		206	B1	11108	Mr. Ashish Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Monday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		214A	B1	5248	Mr. Kapil Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Monday	1	9:00-9:50	CTP303	Machine Learning with AWS Lab	2		214B	B1	6097	Dr. Gaurav Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Monday	3	10:50-11:40	CSE062	Mobile Computing			205	B1	12719	Dr. Shubham Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Monday	4	11:45-12:35	CTV303	Machine Learning with AWS			204	B1	6097	Dr. Gaurav Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Monday	5	12:35-13:25	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		117	B1	5248	Mr. Kapil Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Monday	5	12:35-13:25	MENTORING	MENTORING	2		505A	B3	13263	Ms. Sameeksha Khare	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	1	9:00-9:50	NV62010	Quantum Computing with AI			104	B1	15365	Dr. Sumit Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	2	9:55-10:45	CTV303	Machine Learning with AWS			205	B1	6097	Dr. Gaurav Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	3	10:50-11:40	CTP303	Machine Learning with AWS Lab	1		315	B1	6097	Dr. Gaurav Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	3	10:50-11:40	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		010B	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	5	12:35-13:25	MENTORING	MENTORING			505A	B3	13129	Ms. Urvashi	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	5	12:35-13:25	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		104	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1					9893	Dr. Shivam Tiwari	2
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	9612	Dr. Ramneet	3
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	3311	Dr. Pinki Sagar	5
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	11139	Dr. Rajiv Kumar Nath	6
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1					4274	Dr. Dharm Raj	7
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1							1
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					9893	Dr. Shivam Tiwari	2
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1							3
+B.TECH CSE VII - J (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					4274	Dr. Dharm Raj	7
+B.TECH CSE VII - J (AI & Machine Learning)	Wednesday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		214A	B1	4274	Dr. Dharm Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Wednesday	3	10:50-11:40	CSE062	Mobile Computing			206	B1	12719	Dr. Shubham Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Wednesday	4	11:45-12:35	CTV303	Machine Learning with AWS			205	B1	6097	Dr. Gaurav Raj	
+B.TECH CSE VII - J (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			204	B1	15334	Dr. Sujeet Singh	1
+B.TECH CSE VII - J (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			204	B1	3030	Dr. Deepti Sahu	4
+B.TECH CSE VII - J (AI & Machine Learning)	Friday	1	9:00-9:50	CSE062	Mobile Computing			205	B1	12719	Dr. Shubham Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Friday	2	9:55-10:45	NV62010	Quantum Computing with AI			107	B1	15365	Dr. Sumit Kumar	
+B.TECH CSE VII - J (AI & Machine Learning)	Friday	3	10:50-11:40	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		214A	B1	5248	Mr. Kapil Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Monday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		211A	B1	13131	Ms. Aparna S	
+B.TECH CSE VII - K (AI & Machine Learning)	Monday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		211B	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - K (AI & Machine Learning)	Monday	3	10:50-11:40	CSE062	Mobile Computing			204	B1	5553	Dr. Mayank Kumar Goyal	
+B.TECH CSE VII - K (AI & Machine Learning)	Monday	4	11:45-12:35	CTV303	Machine Learning with AWS			117	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Monday	5	12:35-13:25	MENTORING	MENTORING	2		505B	B3	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	2	9:55-10:45	CTV303	Machine Learning with AWS			204	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	3	10:50-11:40	CTP303	Machine Learning with AWS Lab	2		214C	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	5	12:35-13:25	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		117	B1	13131	Ms. Aparna S	
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	5	12:35-13:25	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		204	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1					4701	Ms. Preeti Dubey	3
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3			4
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	9743	Mr. Nikhil Ranjan	5
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					4701	Ms. Preeti Dubey	3
+B.TECH CSE VII - K (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1							4
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		211B	B1	13131	Ms. Aparna S	
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		211C	B1	12768	Ms. Mekhala	
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	3	10:50-11:40	CSE062	Mobile Computing			205	B1	5553	Dr. Mayank Kumar Goyal	
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	4	11:45-12:35	CTV303	Machine Learning with AWS			204	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	5	12:35-13:25	NV62010	Quantum Computing with AI			117	B1	15365	Dr. Sumit Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			205	B1	14084	Dr. Anjum Mohd Aslam	1
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			205	B1	513	Mr. Amit Upadhyay	2
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			205	B1	15289	Dr. Suresh Kumar	6
+B.TECH CSE VII - K (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			205	B1	9828	Mr. Mohammad Asim	7
+B.TECH CSE VII - K (AI & Machine Learning)	Friday	1	9:00-9:50	CSE062	Mobile Computing			204	B1	5553	Dr. Mayank Kumar Goyal	
+B.TECH CSE VII - K (AI & Machine Learning)	Friday	2	9:55-10:45	MENTORING	MENTORING			505A	B3	5828	Ms. Manju Verma	
+B.TECH CSE VII - K (AI & Machine Learning)	Friday	3	10:50-11:40	CTP303	Machine Learning with AWS Lab	1		119A	B1	12320	Dr. Animesh Kumar	
+B.TECH CSE VII - K (AI & Machine Learning)	Friday	6	13:25-14:15	NV62010	Quantum Computing with AI			108	B1	15365	Dr. Sumit Kumar	
+B.TECH CSE VII - L (AI & Machine Learning)	Monday	3	10:50-11:40	CSAI4202	Robotics and Intelligent Systems			106	B1	12613	Dr. S. Lakshmi	
+B.TECH CSE VII - L (AI & Machine Learning)	Monday	4	11:45-12:35	CTV303	Machine Learning with AWS			104	B1	13884	Dr. Neetu Faujdar	
+B.TECH CSE VII - L (AI & Machine Learning)	Monday	5	12:35-13:25	NV62010	Quantum Computing with AI			106	B1	15365	Dr. Sumit Kumar	
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	2	9:55-10:45	CSAI4202	Robotics and Intelligent Systems			106	B1	12613	Dr. S. Lakshmi	
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	3	10:50-11:40	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		214A	B1	11140	Mr. Ashish Jain	
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	3	10:50-11:40	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		214B	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	6	13:25-14:15	NV62010	Quantum Computing with AI			117	B1	15365	Dr. Sumit Kumar	
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					11108	Mr. Ashish Kumar	4
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					11147	Ms. Sheenam Naaz	7
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					10343	Mr. Kanderp Narayan Mishra	1
+B.TECH CSE VII - L (AI & Machine Learning)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					10941	Mr. Ajai Verma	2
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	1	9:00-9:50	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		211A	B1	11140	Mr. Ashish Jain	
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	1	9:00-9:50	CTP303	Machine Learning with AWS Lab	2		119B	B1	13884	Dr. Neetu Faujdar	
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	3	10:50-11:40	CSAI4202	Robotics and Intelligent Systems			117	B1	12613	Dr. S. Lakshmi	
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	4	11:45-12:35	CTV303	Machine Learning with AWS			106	B1	13884	Dr. Neetu Faujdar	
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	5	12:35-13:25	MENTORING	MENTORING			204	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	5	12:35-13:25	MENTORING	MENTORING	2		205	B1	10882	Prof. (Dr.) Shajee Mohan B. S.	
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			217	B1	10977	Mr. Jitendra Singh	3
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			205	B1	11099	Ms. Kamini	5
+B.TECH CSE VII - L (AI & Machine Learning)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			217	B1	11140	Mr. Ashish Jain	6
+B.TECH CSE VII - L (AI & Machine Learning)	Friday	1	9:00-9:50	CTV303	Machine Learning with AWS			117	B1	13884	Dr. Neetu Faujdar	
+B.TECH CSE VII - L (AI & Machine Learning)	Friday	2	9:55-10:45	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	1		106	B1	11140	Mr. Ashish Jain	
+B.TECH CSE VII - L (AI & Machine Learning)	Friday	2	9:55-10:45	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		104	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - L (AI & Machine Learning)	Friday	3	10:50-11:40	CTP303	Machine Learning with AWS Lab	1		119B	B1	13884	Dr. Neetu Faujdar	
+B.TECH CSE VII - L (AI & Machine Learning)	Friday	3	10:50-11:40	CSAI4500	Applications of AIML in healthcare/ ICT/ Computer Networks	2		211A	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	1	9:00-9:50	CSAV4500	Game Development using Unreal Engine		ARVR LAB	302C	B1	11761	Dr. Harminder Kaur	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	1	9:00-9:50	CSDS4205	Applied pattern recognition Lab	1	DSA	119A	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	3	10:50-11:40	CSE063	Quantum Computing		ARVR	107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	3	10:50-11:40	CSDS4204	Applied pattern recognition		DSA	104	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	4	11:45-12:35	CSDS4100	Business Intelligence		DSA	107	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	5	12:35-13:25	CSE473	Machine Learning			107	B1	10965	Dr. Amit Bhola	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Monday	7	14:20-15:10	CSP497	Capstone - 1					11229	Mr. Shashi Kant	5
+B.TECH CSE VII - M (AR - VR) + (DSA)	Tuesday	2	9:55-10:45	CSE063	Quantum Computing		ARVR	107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Tuesday	2	9:55-10:45	CSDS4204	Applied pattern recognition		DSA	104	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Tuesday	3	10:50-11:40	CSAV4500	Game Development using Unreal Engine		ARVR LAB	302C	B1	11761	Dr. Harminder Kaur	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Tuesday	3	10:50-11:40	CSDS4205	Applied pattern recognition Lab	2	DSA	119A	B1	11139	Dr. Rajiv Kumar Nath	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Tuesday	5	12:35-13:25	CSAV4500	Game Development using Unreal Engine		ARVR	107	B1	11761	Dr. Harminder Kaur	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Tuesday	7	14:20-15:10	CSP497	Capstone - 1			502	B3	11162	Ms. Ashu Goyal	2
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	1	9:00-9:50	CSP473	Machine Learning Lab	1		119A	B1	10965	Dr. Amit Bhola	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	2	9:55-10:45	MENTORING	MENTORING	2		107	B1	8855	Dr. Renu Mishra	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	3	10:50-11:40	CSE063	Quantum Computing		ARVR	107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	3	10:50-11:40	CSDS4100	Business Intelligence		DSA	104	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	4	11:45-12:35	CSE473	Machine Learning			107	B1	10965	Dr. Amit Bhola	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	5	12:35-13:25	NV62010	Quantum Computing with AI			107	B1	15425	Ms. Neha Kumari	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			217	B1	11160	Ms. Mamta Narwaria	1
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			313B	B1	5248	Mr. Kapil Kumar	3
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			217	B1	11226	Mr. Ravikant Kumar Nirala	4
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			217	B1	11761	Dr. Harminder Kaur	6
+B.TECH CSE VII - M (AR - VR) + (DSA)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			313B	B1	8708	Ms. Jyoti Pruthi	7
+B.TECH CSE VII - M (AR - VR) + (DSA)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		119A	B1	10965	Dr. Amit Bhola	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Thursday	2	9:55-10:45	MENTORING	MENTORING			107	B1	11140	Mr. Ashish Jain	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Thursday	3	10:50-11:40	CSDS4100	Business Intelligence		DSA	107	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Thursday	4	11:45-12:35	CSE473	Machine Learning			107	B1	10965	Dr. Amit Bhola	
+B.TECH CSE VII - M (AR - VR) + (DSA)	Thursday	5	12:35-13:25	NV62010	Quantum Computing with AI			313B	B1	15425	Ms. Neha Kumari	
+B.TECH CSE VII - N (AI for IOT)	Monday	1	9:00-9:50	NV62010	Quantum Computing with AI			108	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - N (AI for IOT)	Monday	3	10:50-11:40	CSI051	IoT in Healthcare		IoT in Healthcare	108	B1	4074	Dr. Rani Astya	
+B.TECH CSE VII - N (AI for IOT)	Monday	3	10:50-11:40	CSAI4202	Robotics and Intelligent Systems		Robotics and Intelligent Systems	106	B1	12613	Dr. S. Lakshmi	
+B.TECH CSE VII - N (AI for IOT)	Monday	4	11:45-12:35	CSI401	IoT Security			108	B1	11554	Prof. (Dr.) Velayudham Sathiyasuntharam	
+B.TECH CSE VII - N (AI for IOT)	Monday	5	12:35-13:25	CTV303	Machine Learning with AWS			108	B1	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - N (AI for IOT)	Tuesday	2	9:55-10:45	CSI051	IoT in Healthcare		IoT in Healthcare	108	B1	4074	Dr. Rani Astya	
+B.TECH CSE VII - N (AI for IOT)	Tuesday	2	9:55-10:45	CSAI4202	Robotics and Intelligent Systems		Robotics and Intelligent Systems	106	B1	12613	Dr. S. Lakshmi	
+B.TECH CSE VII - N (AI for IOT)	Tuesday	3	10:50-11:40	CTP303	Machine Learning with AWS Lab	2		211C	B1	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - N (AI for IOT)	Tuesday	6	13:25-14:15	NV62010	Quantum Computing with AI			108	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - N (AI for IOT)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					13129	Ms. Urvashi	3
+B.TECH CSE VII - N (AI for IOT)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					13263	Ms. Sameeksha Khare	6
+B.TECH CSE VII - N (AI for IOT)	Wednesday	3	10:50-11:40	CSI051	IoT in Healthcare		IoT in Healthcare	108	B1	4074	Dr. Rani Astya	
+B.TECH CSE VII - N (AI for IOT)	Wednesday	3	10:50-11:40	CSAI4202	Robotics and Intelligent Systems		Robotics and Intelligent Systems	117	B1	12613	Dr. S. Lakshmi	
+B.TECH CSE VII - N (AI for IOT)	Wednesday	4	11:45-12:35	CSI401	IoT Security			108	B1	11554	Prof. (Dr.) Velayudham Sathiyasuntharam	
+B.TECH CSE VII - N (AI for IOT)	Wednesday	5	12:35-13:25	CTV303	Machine Learning with AWS			108	B1	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - N (AI for IOT)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			313B	B1	12736	Mr. Deepansh Raj	1
+B.TECH CSE VII - N (AI for IOT)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	12768	Ms. Mekhala	2
+B.TECH CSE VII - N (AI for IOT)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			313B	B1	13131	Ms. Aparna S	4
+B.TECH CSE VII - N (AI for IOT)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			313B	B1	13264	Ms. Shifa Shah	5
+B.TECH CSE VII - N (AI for IOT)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	14035	Ms. Gazala Mushtaq	7
+B.TECH CSE VII - N (AI for IOT)	Thursday	1	9:00-9:50	CTP303	Machine Learning with AWS Lab	1		211C	B1	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - N (AI for IOT)	Thursday	3	10:50-11:40	CTV303	Machine Learning with AWS			108	B1	9743	Mr. Nikhil Ranjan	
+B.TECH CSE VII - N (AI for IOT)	Thursday	4	11:45-12:35	CSI401	IoT Security			108	B1	11554	Prof. (Dr.) Velayudham Sathiyasuntharam	
+B.TECH CSE VII - N (AI for IOT)	Thursday	5	12:35-13:25	MENTORING	MENTORING			108	B1	4074	Dr. Rani Astya	
+B.TECH CSE VII - N (AI for IOT)	Thursday	5	12:35-13:25	MENTORING	MENTORING	2		106	B1	11043	Dr. Seema Shukla	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	3	10:50-11:40	CSE473	Machine Learning			109	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	4	11:45-12:35	CSCF4100	Introduction to IoT and It’s Security			109	B1	10881	Dr. Zatin Gupta	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	5	12:35-13:25	CSCF4205	Information Security Audit Monitoring			109	B1	6341	Dr. Avinash Kumar	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	7	14:20-15:10	CSP497	Capstone - 1					15425	Ms. Neha Kumari	4
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	7	14:20-15:10	CSP497	Capstone - 1					15365	Dr. Sumit Kumar	7
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	7	14:20-15:10	CSP497	Capstone - 1					15389	Dr. Akash Punhani	5
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Monday	7	14:20-15:10	CSP497	Capstone - 1					15387	DR. AJAY KUMAR SAHOO	6
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Tuesday	2	9:55-10:45	CSCF4205	Information Security Audit Monitoring			109	B1	6341	Dr. Avinash Kumar	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Tuesday	3	10:50-11:40	CSP473	Machine Learning Lab	1		211B	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Tuesday	3	10:50-11:40	MENTORING	MENTORING	2		109	B1	13264	Ms. Shifa Shah	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Tuesday	5	12:35-13:25	CSCF4100	Introduction to IoT and It’s Security			109	B1	10881	Dr. Zatin Gupta	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					15389	Dr. Akash Punhani	5
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1							6
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Wednesday	3	10:50-11:40	CSCF4100	Introduction to IoT and It’s Security			109	B1	10881	Dr. Zatin Gupta	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Wednesday	4	11:45-12:35	CSE473	Machine Learning			109	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	14124	Ms. Ragini Kumari	1
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1							2
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1					15422	Dr. Sumit Kumar Mishra	3
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1					15337	Dr. Pramod Soni	8
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Thursday	1	9:00-9:50	MENTORING	MENTORING			106	B1	3311	Dr. Pinki Sagar	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		211B	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Thursday	3	10:50-11:40	CSE473	Machine Learning			109	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Thursday	4	11:45-12:35	CSCF4205	Information Security Audit Monitoring			109	B1	6341	Dr. Avinash Kumar	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Thursday	5	12:35-13:25	NV62010	Quantum Computing with AI			107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - O (Cyber & Forensic-MicroSoft)	Thursday	6	13:25-14:15	NV62010	Quantum Computing with AI			107	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	2	9:55-10:45	CSE473	Machine Learning			117	B1	10343	Mr. Kanderp Narayan Mishra	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	3	10:50-11:40	CSE062	Mobile Computing			118	B1	9005	Dr. Bal Krishna Saraswat	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	4	11:45-12:35	CSP473	Machine Learning Lab			119A	B1	10343	Mr. Kanderp Narayan Mishra	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	7	14:20-15:10	CSP497	Capstone - 1					15311	Ms. Akanksha Srivastava	1
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	7	14:20-15:10	CSP497	Capstone - 1					15310	Dr. Lakshman Ji	5
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	8	15:15-16:05	CSP497	Capstone - 1					15311	Ms. Akanksha Srivastava	1
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	8	15:15-16:05	CSP497	Capstone - 1							5
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Monday	8	15:15-16:05	CSP497	Capstone - 1					15353	Dr. Harshita Tuli	7
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Tuesday	1	9:00-9:50	NV62010	Quantum Computing with AI			109	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Tuesday	2	9:55-10:45	CSE062	Mobile Computing			118	B1	9005	Dr. Bal Krishna Saraswat	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Tuesday	3	10:50-11:40	NV62010	Quantum Computing with AI			117	B1	15311	Ms. Akanksha Srivastava	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Tuesday	4	11:45-12:35	CSE473	Machine Learning			117	B1	10343	Mr. Kanderp Narayan Mishra	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Tuesday	5	12:35-13:25	MENTORING	MENTORING			NG			505B B3 10956	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Wednesday	1	9:00-9:50	CSE473	Machine Learning			117	B1	10343	Mr. Kanderp Narayan Mishra	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Wednesday	3	10:50-11:40	CSE062	Mobile Computing			118	B1	9005	Dr. Bal Krishna Saraswat	
+B.TECH CSE VII - P (CSE)FS Dev Xebia It Architects	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	15298	Prof. (Dr.) Shubham Joshi	3
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	1	9:00-9:50	NV62010	Quantum Computing with AI			118	B1	12246	Mr. Ketan Anand	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	2	9:55-10:45	MENTORING	MENTORING			118	B1	3030	Dr. Deepti Sahu	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	2	9:55-10:45	MENTORING	MENTORING	2		106	B1	9750	Dr. Nidhi Gupta	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	3	10:50-11:40	CSE473	Machine Learning			105	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	4	11:45-12:35	CBT061	Blockchain Risk Management		BCT	105	B1	5248	Mr. Kapil Kumar	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	4	11:45-12:35	CSCT4102	Disaster Recovery and Backup Storage in Cloud		CTV	106	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	5	12:35-13:25	CBT401	Cyber Security in Blockchain Technology		BCT	104	B1	8855	Dr. Renu Mishra	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Monday	5	12:35-13:25	CTV401	IT Governance and Risk Management in Cloud		CTV	105	B1	15353	Dr. Harshita Tuli	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	1	9:00-9:50	CSP473	Machine Learning Lab	1		218A	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	5	12:35-13:25	CBT061	Blockchain Risk Management		BCT	105	B1	5248	Mr. Kapil Kumar	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	5	12:35-13:25	CSCT4102	Disaster Recovery and Backup Storage in Cloud		CTV	106	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	6	13:25-14:15	CSP497	Capstone - 1					9005	Dr. Bal Krishna Saraswat	1
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	6	13:25-14:15	CSP497	Capstone - 1					14040	Dr. Nikhil Sharma	3
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	6	13:25-14:15	CSP497	Capstone - 1					10003	Mr. Durgesh Kumar	4
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	6	13:25-14:15	CSP497	Capstone - 1					12246	Mr. Ketan Anand	6
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	6	13:25-14:15	CSP497	Capstone - 1					14125	Mr. Kanamala Suresh	7
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					9005	Dr. Bal Krishna Saraswat	1
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Tuesday	8	15:15-16:05	CSP497	Capstone - 1					10003	Mr. Durgesh Kumar	4
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	3	10:50-11:40	CBT061	Blockchain Risk Management		BCT	010A	B1	5248	Mr. Kapil Kumar	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	3	10:50-11:40	CSCT4102	Disaster Recovery and Backup Storage in Cloud		CTV	106	B1	9768	Dr. Swati Singal	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	4	11:45-12:35	CSE473	Machine Learning			105	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	5	12:35-13:25	CBT401	Cyber Security in Blockchain Technology		BCT	104	B1	8855	Dr. Renu Mishra	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	5	12:35-13:25	CTV401	IT Governance and Risk Management in Cloud		CTV	105	B1	15353	Dr. Harshita Tuli	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1			707B	B2	12320	Dr. Animesh Kumar	2
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Wednesday	6	13:25-14:15	CSP497	Capstone - 1					5828	Ms. Manju Verma	5
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Thursday	1	9:00-9:50	CSP473	Machine Learning Lab	2		119B	B1	11226	Mr. Ravikant Kumar Nirala	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Thursday	3	10:50-11:40	CBT401	Cyber Security in Blockchain Technology		BCT	104	B1	8855	Dr. Renu Mishra	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Thursday	3	10:50-11:40	CTV401	IT Governance and Risk Management in Cloud		CTV	105	B1	15353	Dr. Harshita Tuli	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Thursday	4	11:45-12:35	NV62010	Quantum Computing with AI			118	B1	12246	Mr. Ketan Anand	
+B.TECH CSE VII - Q (Block Chain) + (CTV)	Thursday	5	12:35-13:25	CSE473	Machine Learning			117	B1	11226	Mr. Ravikant Kumar Nirala	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	1	9:00-9:50	CSCR2100	Computer Networks			313A	B1	11168	Dr. Laxmi Kant Sagar	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	2	9:55-10:45	SKP2300	Logical Skills Building and Soft Skills			313B	B1	10858	Mr. Vivek Kwatra (SS)	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	3	10:50-11:40	CSCR2503	Object Oriented Programming Using Java	1		302C	B1	9598	Dr. Shelja Sharma	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	3	10:50-11:40	CSCR2503	Object Oriented Programming Using Java	2		315	B1	15337	Dr. Pramod Soni	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	6	13:25-14:15	CSCR2501	Advanced Data Structure Lab	1		010A	B1	15289	Dr. Suresh Kumar	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	6	13:25-14:15	CSCR2501	Advanced Data Structure Lab	2		214C	B1	9828	Mr. Mohammad Asim	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	8	15:15-16:05	CSCR2102	Principles of Operating System			104	B1		Ms. Shaifali Sharma	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	9	16:05-16:55	CSCR2101	Discrete Structures	1		104	B1	8708	Ms. Jyoti Pruthi	
+B.Tech CSE (SPL) III - G (AI & ML)	Monday	9	16:05-16:55	MENTORING	MENTORING	2		105	B1	14125	Mr. Kanamala Suresh	
+B.Tech CSE (SPL) III - G (AI & ML)	Tuesday	1	9:00-9:50	CSAI2100	Concept of Machine Learning			313B	B1	11845	Dr. Jyoti Gautam	
+B.Tech CSE (SPL) III - G (AI & ML)	Tuesday	2	9:55-10:45	CSCR2103	Computer Organization and Architecture			313B	B1	11845	Dr. Jyoti Gautam	
+B.Tech CSE (SPL) III - G (AI & ML)	Tuesday	3	10:50-11:40	CSCR2500	Computer Networks Lab	2		211A	B1	11167	Dr. Amit Sharma	
+B.Tech CSE (SPL) III - G (AI & ML)	Tuesday	6	13:25-14:15	CSCR2501	Advanced Data Structure Lab	1		010A	B1	15289	Dr. Suresh Kumar	
+B.Tech CSE (SPL) III - G (AI & ML)	Tuesday	6	13:25-14:15	CSCR2501	Advanced Data Structure Lab	2		010B	B1	9828	Mr. Mohammad Asim	
+B.Tech CSE (SPL) III - G (AI & ML)	Tuesday	8	15:15-16:05	SKP2300	Logical Skills Building and Soft Skills			313A	B1	10858	Mr. Vivek Kwatra (SS)	
+B.Tech CSE (SPL) III - G (AI & ML)	Wednesday	2	9:55-10:45	CSAI2100	Concept of Machine Learning			313B	B1	11845	Dr. Jyoti Gautam	
+B.Tech CSE (SPL) III - G (AI & ML)	Wednesday	3	10:50-11:40	CSCR2103	Computer Organization and Architecture			105	B1	11845	Dr. Jyoti Gautam	
+B.Tech CSE (SPL) III - G (AI & ML)	Wednesday	6	13:25-14:15	CSCR2502	Principles of Operating System Lab	1		010B	B1		Ms. Shaifali Sharma	
+B.Tech CSE (SPL) III - G (AI & ML)	Wednesday	6	13:25-14:15	CSAI2500	Concept of Machine Learning Lab	2		302C	B1	11845	Dr. Jyoti Gautam	
+B.Tech CSE (SPL) III - G (AI & ML)	Wednesday	8	15:15-16:05	CSCR2600	Project Based L
+<truncated 106322 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.

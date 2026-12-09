@@ -1,7 +1,7 @@
 # AI-Based University Timetable Management System for Conflict-Free Scheduling
 
 > **Final Year B.Tech Computer Science & Engineering Project**  
-> **Authors**: Mayank, Aishwarya Shelke, Rakshit Bisht, Dr. Ramneet, Mamta Narwaria (Sharda University)
+> **Authors**: Mayank, Rakshit Bisht, Dr. Ramneet, Dr. Mamta Narwaria (Sharda University)
 
 ---
 
